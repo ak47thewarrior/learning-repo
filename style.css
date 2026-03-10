@@ -1,0 +1,16 @@
+#rootContainer {
+    background-color: black;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.btn {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    background: #3d3e40;
+    color: white;
+}
